@@ -88,7 +88,7 @@ PORT    STATE SERVICE   VERSION
 **Question 3: What FreePBX version is disclosed in the page footer?**
 - Looking at the page footer, the FreePBX platform version is `16.0.40.7`.
 
-![image](https://hackmd.io/_uploads/BkUR8p8-mx.png)
+![image](../../screenshot/connected.png)
 
 :::danger
 I researched whether this FreePBX version has any known CVEs I could exploit.
