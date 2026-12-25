@@ -17,7 +17,7 @@ Based on the challenge scenario, this web application is an internal file-sharin
 
 For security reasons, the application doesn't allow normal self-registration or login. Instead, new accounts must be verified through a token sent to an email address under the hardcoded domain `@gonuclear.com`.
 
-![image](https://hackmd.io/_uploads/S1P0lNYZXg.png)
+![image](../../screenshot/nova1.png)
 
 > [!NOTE]
 > This means we can't register or log in as a normal employee, since we don't control any valid `@gonuclear.com` mailbox to receive the verification email.
@@ -107,7 +107,7 @@ That's exactly what happens here: `/api/docs` reveals two POST endpoints under t
 
 Neither endpoint enforces any authentication or authorization. The real issue is **Broken Access Control / sensitive data exposure**: a verification token that's supposed to only ever reach the user's real inbox can instead be read back directly from the API by anyone who knows (or registers) the target email address.
 
-![image](https://hackmd.io/_uploads/rkvSWdFbXg.png)
+![image](../../screenshot/nova2.png)
 
 ### Attack path
 
